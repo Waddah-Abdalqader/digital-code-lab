@@ -1,0 +1,6 @@
+{
+  "name": "Digital Code Lab",
+  "description": "Comprehensive trilingual (AR/TR/EN) Digital Number System & Code Converter Lab with interactive LED bit visualizer, step-by-step math explanations, BCD/weighted codes, Gray code, complements, parity bits, ASCII/Base64 encoder, and searchable cheat sheet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
